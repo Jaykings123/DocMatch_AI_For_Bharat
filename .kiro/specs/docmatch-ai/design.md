@@ -77,6 +77,10 @@ This design document addresses all functional requirements (FR-2.1 through FR-2.
 
 ### 1.2 Data Flow Pipeline
 
+![DocMatch AI System Flow Diagram](../../../assets/system-flow-diagram.png)
+
+**Detailed Flow Description:**
+
 ```
 Patient Input (Hindi/Tamil/EN)
     │
